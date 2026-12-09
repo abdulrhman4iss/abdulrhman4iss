@@ -37,13 +37,13 @@
 
 ### 🎓 IT Academic
 
-A Flutter application built for students, powered by **Firebase**, **Firebase Storage**, and **NoSQL**, with search and file sharing — doctors upload files to storage and students download and use them.
+A Flutter application built for students, powered by **Firebase** for data storage and **Supabase Storage** for file storage, with **NoSQL**, search, and file sharing — doctors upload files to Supabase Storage and students download and use them.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![NoSQL](https://img.shields.io/badge/NoSQL-4DB33D?style=flat-square&logo=mongodb&logoColor=white)
-![Firebase Storage](https://img.shields.io/badge/Firebase%20Storage-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Supabase Storage](https://img.shields.io/badge/Supabase%20Storage-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
 #### 📥 Download the App
 
