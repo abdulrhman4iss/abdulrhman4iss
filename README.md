@@ -63,6 +63,7 @@ https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drive
 | --- | --- | --- |
 | **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
 | **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter | Flutter · Dart |
+| **[Daftar](https://github.com/abdulrhman4iss/daftar-debts)** | Easy modern debt notebook for grocery shop owners, with daily email backup and reminders | Flutter · Firebase |
 
 ---
 
