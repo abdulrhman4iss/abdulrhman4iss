@@ -6,17 +6,17 @@
   <img alt="issa" src="assets/issa-logo-black.png" width="520">
 </picture>
 
-### Full-Stack & Mobile Developer
+## Full-Stack & Mobile Developer
 
-**Laravel · Flutter · React**
+### Laravel · Flutter · React
 
 أهلاً وسهلاً — أنا مطوّر أبني أنظمة وتطبيقات عملية، وتخصصي الذي أركّز عليه هو **Laravel** للباك إند، و**Flutter** لتطبيقات الجوال، و**React** لواجهات الويب.
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
+[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
+[![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
 
 </div>
 
@@ -31,20 +31,37 @@
 - 🚀 Several projects are still in progress and not uploaded here yet — they are coming soon, in shaa Allah
 - ⚛️ I understand React and I am preparing React projects to publish here in the future
 
+---
+
 ## 🚀 Featured Projects
 
 ### 🎓 IT Academic
 
 A Flutter application built for students, powered by **Firebase** and **NoSQL**, with search and file sharing — doctors upload files and students download and use them.
 
-[![Download IT Academic](https://img.shields.io/badge/Download-IT%20Academic-02569B?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drivesdk)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![NoSQL](https://img.shields.io/badge/NoSQL-4DB33D?style=flat-square&logo=mongodb&logoColor=white)
 
-> 📥 This is the download link for the app. The source code is not public yet — I will share it in the future, in shaa Allah, after I finalize it.
+#### 📥 Download the App
+
+For a faster and more reliable download, **copy the link below and paste it into Chrome**:
+
+```text
+https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drivesdk
+```
+
+> 🔒 The source code is not public yet — I will share it in the future, in shaa Allah, after I finalize it.
+
+### More Projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
 | **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
 | **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter | Flutter · Dart |
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -54,11 +71,13 @@ A Flutter application built for students, powered by **Firebase** and **NoSQL**,
 
 **Backend & Databases**
 
-`PHP` · `MySQL` · `Firebase` · `Supabase`
+`PHP` · `MySQL` · `Firebase` · `Supabase` · `NoSQL`
 
 **Languages & Tools**
 
 `Dart` · `TypeScript` · `Java` · `HTML` · `Git` · `GitHub`
+
+---
 
 ## 🔨 Currently Building
 
