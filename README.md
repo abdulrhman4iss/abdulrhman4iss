@@ -1,16 +1,53 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**abdulrhman4iss/abdulrhman4iss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/issa-logo-white.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/issa-logo-black.png">
+  <img alt="issa" src="assets/issa-logo-black.png" width="520">
+</picture>
 
-Here are some ideas to get you started:
+### Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+أهلاً وسهلاً — أطوّر أنظمة وتطبيقات عملية، وأهتم بتحويل الأفكار إلى مشاريع منظمة وقابلة للاستخدام.
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Asset Management System for organizing and tracking assets with QR codes | PHP · Laravel · MySQL |
+| **[clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic management project built with a focus on core system logic | C++ |
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+`PHP` · `TypeScript` · `Java` · `C++` · `HTML`
+
+**Frameworks & Tools**
+
+`Laravel` · `MySQL` · `Git` · `GitHub`
+
+## 💡 What I Build
+
+- Management systems and dashboards
+- Web applications with structured backends
+- Desktop / system projects in C++ and Java
+- Clean, maintainable code that is easy to extend
+
+## 🌱 Currently
+
+- Improving and documenting my existing projects
+- Building new applications and uploading them here
+- Learning by shipping real projects, one at a time
+
+---
+
+<div align="center">
+
+**Thanks for visiting my profile — feel free to explore my repositories ⭐**
+
+</div>
