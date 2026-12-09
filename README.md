@@ -37,12 +37,13 @@
 
 ### 🎓 IT Academic
 
-A Flutter application built for students, powered by **Firebase** and **NoSQL**, with search and file sharing — doctors upload files and students download and use them.
+A Flutter application built for students, powered by **Firebase**, **Firebase Storage**, and **NoSQL**, with search and file sharing — doctors upload files to storage and students download and use them.
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![NoSQL](https://img.shields.io/badge/NoSQL-4DB33D?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase Storage](https://img.shields.io/badge/Firebase%20Storage-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 #### 📥 Download the App
 
@@ -52,6 +53,8 @@ For a faster and more reliable download, **copy the link below and paste it into
 https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drivesdk
 ```
 
+> 💡 If the download does not start or feels slow, try again at another time.
+>
 > 🔒 The source code is not public yet — I will share it in the future, in shaa Allah, after I finalize it.
 
 ### More Projects
