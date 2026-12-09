@@ -33,6 +33,14 @@
 
 ## 🚀 Featured Projects
 
+### 🎓 IT Academic
+
+A Flutter application built for students, powered by **Firebase** and **NoSQL**, with search and file sharing — doctors upload files and students download and use them.
+
+[![Download IT Academic](https://img.shields.io/badge/Download-IT%20Academic-02569B?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drivesdk)
+
+> 📥 This is the download link for the app. The source code is not public yet — I will share it in the future, in shaa Allah, after I finalize it.
+
 | Project | Description | Stack |
 | --- | --- | --- |
 | **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
