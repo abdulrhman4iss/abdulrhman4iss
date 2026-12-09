@@ -6,48 +6,70 @@
   <img alt="issa" src="assets/issa-logo-black.png" width="520">
 </picture>
 
-### Software Developer
+### Full-Stack & Mobile Developer
 
-أهلاً وسهلاً — أطوّر أنظمة وتطبيقات عملية، وأهتم بتحويل الأفكار إلى مشاريع منظمة وقابلة للاستخدام.
+**Laravel · Flutter · React**
+
+أهلاً وسهلاً — أنا مطوّر أبني أنظمة وتطبيقات عملية، وتخصصي الذي أركّز عليه هو **Laravel** للباك إند، و**Flutter** لتطبيقات الجوال، و**React** لواجهات الويب.
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
 </div>
 
 ---
 
+## ✨ About Me
+
+- 🎯 Specializing in **Laravel, Flutter, and React**
+- 📱 Building Flutter apps that real students actually use
+- 🔥 Working with **Firebase** and **Supabase** for authentication, databases, and file storage
+- 📂 Building systems where doctors upload files and students download and use them
+- 🚀 Several projects are still in progress and not uploaded here yet — they are coming soon, in shaa Allah
+- ⚛️ I understand React and I am preparing React projects to publish here in the future
+
 ## 🚀 Featured Projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Asset Management System for organizing and tracking assets with QR codes | PHP · Laravel · MySQL |
-| **[clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic management project built with a focus on core system logic | C++ |
+| **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
+| **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter | Flutter · Dart |
 
 ## 🛠️ Tech Stack
 
-**Languages**
+**My Specialization**
 
-`PHP` · `TypeScript` · `Java` · `C++` · `HTML`
+`Laravel` · `Flutter` · `React`
 
-**Frameworks & Tools**
+**Backend & Databases**
 
-`Laravel` · `MySQL` · `Git` · `GitHub`
+`PHP` · `MySQL` · `Firebase` · `Supabase`
+
+**Languages & Tools**
+
+`Dart` · `TypeScript` · `Java` · `HTML` · `Git` · `GitHub`
+
+## 🔨 Currently Building
+
+- 📱 Flutter applications used by my classmates
+- ☁️ Apps powered by Firebase and Supabase
+- 📁 File-sharing workflows: doctors upload, students download
+- ⚛️ React projects in preparation — coming to this profile soon
 
 ## 💡 What I Build
 
-- Management systems and dashboards
-- Web applications with structured backends
-- Desktop / system projects in C++ and Java
-- Clean, maintainable code that is easy to extend
-
-## 🌱 Currently
-
-- Improving and documenting my existing projects
-- Building new applications and uploading them here
-- Learning by shipping real projects, one at a time
+- Management systems and dashboards with Laravel
+- Cross-platform mobile apps with Flutter
+- Modern web interfaces with React
+- Practical tools that solve real problems for real users
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile — feel free to explore my repositories ⭐**
+**Thanks for visiting my profile — more projects are on the way ⭐**
 
 </div>
