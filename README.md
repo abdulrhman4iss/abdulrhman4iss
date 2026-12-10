@@ -12,6 +12,11 @@
 
 **[🌐 موقعي الشخصي](https://issa-portfolio-eight.vercel.app)**
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Laravel+Developer;Flutter+Developer;React+Developer;Building+Real+Systems" alt="Typing animation">
+</div>
+
+
 أهلاً وسهلاً — أنا مطوّر أبني أنظمة وتطبيقات عملية، وتخصصي الذي أركّز عليه هو **Laravel** للباك إند، و**Flutter** لتطبيقات الجوال، و**React** لواجهات الويب.
 
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
@@ -25,6 +30,25 @@
 ---
 
 ## ✨ About Me
+```typescript
+const issa = {
+  role: "Full-Stack & Mobile Developer",
+  focus: ["Laravel", "Flutter", "React"],
+  building: ["OUDDA", "Daftar Debts", "IT Academic", "Clinic"],
+  motto: "Polished, fast and made for real people."
+};
+```
+
+## 🛠️ Tech Stack
+
+**Programming Languages:**
+
+![Languages](https://skillicons.dev/icons?i=php,dart,js,ts,html,css)
+
+**Frameworks & Tools:**
+
+![Frameworks](https://skillicons.dev/icons?i=laravel,flutter,react,firebase,supabase,mysql,git,github,vscode)
+
 
 - 🎯 Specializing in **Laravel, Flutter, and React**
 - 📱 Building Flutter apps that real students actually use
