@@ -10,6 +10,10 @@
 
 ### Laravel · Flutter · React
 
+### 🌐 [زوروا موقعي — issa-portfolio-eight.vercel.app](https://issa-portfolio-eight.vercel.app)
+
+[![Portfolio](https://img.shields.io/badge/🌐_My_Portfolio-issa--portfolio--eight.vercel.app-000000?style=for-the-badge)](https://issa-portfolio-eight.vercel.app)
+
 أهلاً وسهلاً — أنا مطوّر أبني أنظمة وتطبيقات عملية، وتخصصي الذي أركّز عليه هو **Laravel** للباك إند، و**Flutter** لتطبيقات الجوال، و**React** لواجهات الويب.
 
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
@@ -64,7 +68,7 @@ https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drive
 | **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
 | **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter | Flutter · Dart |
 | **[Daftar](https://github.com/abdulrhman4iss/daftar-debts)** | Arabic offline debt notebook for grocery shop owners, with 1am Google Drive backup and customer statements | Flutter |
-| **[issa Portfolio](https://abdulrhman4iss.github.io/issa-portfolio/)** | My personal glass-design portfolio website — auto-updated from GitHub, with direct project ordering via WhatsApp · [Source code](https://github.com/abdulrhman4iss/issa-portfolio) | React · Vite |
+| **[issa Portfolio](https://issa-portfolio-eight.vercel.app/)** | My personal glass-design portfolio website — auto-updated from GitHub, with direct project ordering via WhatsApp · [Source code](https://github.com/abdulrhman4iss/issa-portfolio) | React · Vite |
 
 ---
 
