@@ -1,3 +1,11 @@
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=header&text=%3E_%20issa&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Animated header" width="100%">
+</div>
+
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=7FB2E5&center=true&vCenter=true&width=650&lines=OUDDA+%E2%80%94+Asset+Management+with+QR;Daftar+Debts+%E2%80%94+Offline+Arabic+App;IT+Academic+%E2%80%94+Files+for+Students;Clinic+%E2%80%94+Flutter+App" alt="Projects typing animation">
+</div>
 <div align="center">
 
 <picture>
@@ -130,4 +138,8 @@ https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drive
 
 **Thanks for visiting my profile — more projects are on the way ⭐**
 
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=90&section=footer" alt="Animated footer" width="100%">
 </div>
