@@ -10,9 +10,7 @@
 
 ### Laravel · Flutter · React
 
-### 🌐 [زوروا موقعي — issa-portfolio-eight.vercel.app](https://issa-portfolio-eight.vercel.app)
-
-[![Portfolio](https://img.shields.io/badge/🌐_My_Portfolio-issa--portfolio--eight.vercel.app-000000?style=for-the-badge)](https://issa-portfolio-eight.vercel.app)
+**[🌐 موقعي الشخصي](https://issa-portfolio-eight.vercel.app)**
 
 أهلاً وسهلاً — أنا مطوّر أبني أنظمة وتطبيقات عملية، وتخصصي الذي أركّز عليه هو **Laravel** للباك إند، و**Flutter** لتطبيقات الجوال، و**React** لواجهات الويب.
 
