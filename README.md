@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=7FB2E5&center=true&vCenter=true&width=650&lines=OUDDA+%E2%80%94+Asset+Management+with+QR;Daftar+Debts+%E2%80%94+Offline+Arabic+App;IT+Academic+%E2%80%94+Files+for+Students;Clinic+%E2%80%94+Flutter+App" alt="Projects typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=7FB2E5&center=true&vCenter=true&width=650&lines=OUDDA+%E2%80%94+Asset+Management+with+QR;Daftar+Debts+%E2%80%94+Offline+Arabic+App;IT+Academic+%E2%80%94+Files+for+Students;Clinic+%E2%80%94+Flutter+App;Guess+Me+%E2%80%94+Party+Game;Student+Management+%E2%80%94+Jakarta+EE" alt="Projects typing animation">
 </div>
 <div align="center">
 
@@ -42,7 +42,7 @@
 const issa = {
   role: "Full-Stack & Mobile Developer",
   focus: ["Laravel", "Flutter", "React"],
-  building: ["OUDDA", "Daftar Debts", "IT Academic", "Clinic"],
+  building: ["OUDDA", "Daftar Debts", "IT Academic", "Clinic", "Guess Me", "Student Management System"],
   motto: "Polished, fast and made for real people."
 };
 ```
@@ -98,6 +98,8 @@ https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drive
 | **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
 | **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter | Flutter · Dart |
 | **[Daftar](https://github.com/abdulrhman4iss/daftar-debts)** | Arabic offline debt notebook for grocery shop owners, with 1am Google Drive backup and customer statements | Flutter |
+| **[Guess Me «مين أنا؟»](https://github.com/abdulrhman4iss/guess-me)** | Heads Up-style Flutter party game — 140 characters, two teams, talk hints, phone tilt for correct/skip, sound & vibration, glass design · [📥 Download APK](https://github.com/abdulrhman4iss/guess-me/releases/download/v0.1.2/app-arm64-v8a-release.apk) | Flutter · Dart |
+| **[Student Management System](https://github.com/abdulrhman4iss/StudentManagementSystem)** | University student management system — Admin/Employee roles, students, teachers, courses, enrollments, grades, GPA calculation & reports | Jakarta EE · GlassFish · MySQL |
 | **[issa Portfolio](https://issa-portfolio-eight.vercel.app/)** | My personal glass-design portfolio website — auto-updated from GitHub, with direct project ordering via WhatsApp · [Source code](https://github.com/abdulrhman4iss/issa-portfolio) | React · Vite |
 
 ---
