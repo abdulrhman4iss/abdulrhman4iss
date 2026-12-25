@@ -14,9 +14,9 @@
   <img alt="issa" src="assets/issa-logo-black.png" width="520">
 </picture>
 
-## Full-Stack & Mobile Developer
+## Laravel & Flutter Developer
 
-### Laravel · Flutter · React
+### Backend systems · Mobile apps · React interfaces
 
 **[🌐 موقعي الشخصي](https://issa-portfolio-eight.vercel.app)**
 
@@ -25,7 +25,7 @@
 </div>
 
 
-أهلاً وسهلاً — أنا مطوّر أبني أنظمة وتطبيقات عملية، وتخصصي الذي أركّز عليه هو **Laravel** للباك إند، و**Flutter** لتطبيقات الجوال، و**React** لواجهات الويب.
+أهلاً وسهلاً — أنا عبدالرحمن عيسى، مطوّر أركّز على بناء **أنظمة Laravel** و**تطبيقات Flutter** عملية يستخدمها ناس حقيقيون، مع واجهات **React** حديثة عند الحاجة.
 
 [![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
 [![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
@@ -63,7 +63,7 @@ const issa = {
 - 🔥 Working with **Firebase** and **Supabase** for authentication, databases, and file storage
 - 📂 Building systems where doctors upload files and students download and use them
 - 🚀 Several projects are still in progress and not uploaded here yet — they are coming soon, in shaa Allah
-- ⚛️ I understand React and I am preparing React projects to publish here in the future
+- ⚛️ Building modern React interfaces and portfolio experiences
 
 ---
 
@@ -96,36 +96,19 @@ https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drive
 | Project | Description | Stack |
 | --- | --- | --- |
 | **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
-| **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter | Flutter · Dart |
-| **[Daftar](https://github.com/abdulrhman4iss/daftar-debts)** | Arabic offline debt notebook for grocery shop owners, with 1am Google Drive backup and customer statements | Flutter |
+| **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter · [Download APK](https://github.com/abdulrhman4iss/clinic/releases/download/v1.0.0/app-arm64-v8a-release.apk) | Flutter · Dart |
+| **[Daftar](https://github.com/abdulrhman4iss/daftar-debts)** | Arabic offline debt notebook for grocery shop owners, offline-first, with daily on-device backup at 10:30 PM and customer statements · [Live preview](https://abdulrhman4iss.github.io/daftar-debts/) · [Download APK](https://github.com/abdulrhman4iss/daftar-debts/releases/download/v0.4.1/app-arm64-v8a-release.apk) | Flutter |
 | **[Guess Me «مين أنا؟»](https://github.com/abdulrhman4iss/guess-me)** | Heads Up-style Flutter party game — 140 characters, two teams, talk hints, phone tilt for correct/skip, sound & vibration, glass design · [📥 Download APK](https://github.com/abdulrhman4iss/guess-me/releases/download/v0.1.3/app-arm64-v8a-release.apk) | Flutter · Dart |
 | **[Student Management System](https://github.com/abdulrhman4iss/StudentManagementSystem)** | University student management system — Admin/Employee roles, students, teachers, courses, enrollments, grades, GPA calculation & reports | Jakarta EE · GlassFish · MySQL |
 | **[issa Portfolio](https://issa-portfolio-eight.vercel.app/)** | My personal glass-design portfolio website — auto-updated from GitHub, with direct project ordering via WhatsApp · [Source code](https://github.com/abdulrhman4iss/issa-portfolio) | React · Vite |
 
----
-
-## 🛠️ Tech Stack
-
-**My Specialization**
-
-`Laravel` · `Flutter` · `React`
-
-**Backend & Databases**
-
-`PHP` · `MySQL` · `Firebase` · `Supabase` · `NoSQL`
-
-**Languages & Tools**
-
-`Dart` · `TypeScript` · `Java` · `HTML` · `Git` · `GitHub`
-
----
 
 ## 🔨 Currently Building
 
 - 📱 Flutter applications used by my classmates
 - ☁️ Apps powered by Firebase and Supabase
 - 📁 File-sharing workflows: doctors upload, students download
-- ⚛️ React projects in preparation — coming to this profile soon
+- ⚛️ React interfaces, including this portfolio
 
 ## 💡 What I Build
 
