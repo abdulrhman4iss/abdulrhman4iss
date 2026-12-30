@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=header&text=%3E_%20issa&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Animated header" width="100%">
 </div>
@@ -21,9 +20,8 @@
 **[🌐 موقعي الشخصي](https://issa-portfolio-eight.vercel.app)**
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Laravel+Developer;Flutter+Developer;React+Developer;Building+Real+Systems" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=7FB2E5&center=true&vCenter=true&width=700&lines=Laravel+Developer;Flutter+Developer;React+Developer;Building+Real+Systems" alt="Typing animation">
 </div>
-
 
 أهلاً وسهلاً — أنا عبدالرحمن عيسى، مطوّر أركّز على بناء **أنظمة Laravel** و**تطبيقات Flutter** عملية يستخدمها ناس حقيقيون، مع واجهات **React** حديثة عند الحاجة.
 
@@ -56,7 +54,6 @@ const issa = {
 **Frameworks & Tools:**
 
 ![Frameworks](https://skillicons.dev/icons?i=laravel,flutter,react,firebase,supabase,mysql,git,github,vscode)
-
 
 - 🎯 Specializing in **Laravel, Flutter, and React**
 - 📱 Building Flutter apps that real students actually use
@@ -97,11 +94,10 @@ https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drive
 | --- | --- | --- |
 | **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
 | **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter · [Download APK](https://github.com/abdulrhman4iss/clinic/releases/download/v1.0.0/app-arm64-v8a-release.apk) | Flutter · Dart |
-| **[Daftar](https://github.com/abdulrhman4iss/daftar-debts)** | Arabic offline debt notebook for grocery shop owners, offline-first, with daily on-device backup at 10:30 PM and customer statements · [Live preview](https://abdulrhman4iss.github.io/daftar-debts/) · [Download APK](https://github.com/abdulrhman4iss/daftar-debts/releases/download/v0.4.1/app-arm64-v8a-release.apk) | Flutter |
+| **[Daftar](https://github.com/abdulrhman4iss/daftar-debts)** | Arabic offline debt notebook for all commercial activities, offline-first, with daily on-device backup at 10:30 PM and customer statements · [Live preview](https://abdulrhman4iss.github.io/daftar-debts/) · [Download APK](https://github.com/abdulrhman4iss/daftar-debts/releases/download/v0.4.1/app-arm64-v8a-release.apk) | Flutter |
 | **[Guess Me «مين أنا؟»](https://github.com/abdulrhman4iss/guess-me)** | Heads Up-style Flutter party game — 140 characters, two teams, talk hints, phone tilt for correct/skip, sound & vibration, glass design · [📥 Download APK](https://github.com/abdulrhman4iss/guess-me/releases/download/v0.1.3/app-arm64-v8a-release.apk) | Flutter · Dart |
 | **[Student Management System](https://github.com/abdulrhman4iss/StudentManagementSystem)** | University student management system — Admin/Employee roles, students, teachers, courses, enrollments, grades, GPA calculation & reports | Jakarta EE · GlassFish · MySQL |
 | **[issa Portfolio](https://issa-portfolio-eight.vercel.app/)** | My personal glass-design portfolio website — auto-updated from GitHub, with direct project ordering via WhatsApp · [Source code](https://github.com/abdulrhman4iss/issa-portfolio) | React · Vite |
-
 
 ## 🔨 Currently Building
 
