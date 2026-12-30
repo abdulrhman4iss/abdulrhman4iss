@@ -1,129 +1,204 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=120&section=header&text=%3E_%20issa&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Animated header" width="100%">
-</div>
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=7FB2E5&center=true&vCenter=true&width=650&lines=OUDDA+%E2%80%94+Asset+Management+with+QR;Daftar+Debts+%E2%80%94+Offline+Arabic+App;IT+Academic+%E2%80%94+Files+for+Students;Clinic+%E2%80%94+Flutter+App;Guess+Me+%E2%80%94+Party+Game;Student+Management+%E2%80%94+Jakarta+EE;Laravel+Auth+%26+Roles;Laravel+Breeze+Design" alt="Projects typing animation">
-</div>
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1f6feb&height=180&section=header&text=%3E_%20issa&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Laravel%20%7C%20Flutter%20%7C%20React&descAlignY=62&descSize=18" alt="issa — Laravel, Flutter and React developer" width="100%">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/issa-logo-white.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/issa-logo-black.png">
-  <img alt="issa" src="assets/issa-logo-black.png" width="520">
+  <img alt=">_ issa" src="assets/issa-logo-black.png" width="430">
 </picture>
 
-## Laravel & Flutter Developer
+# عبدالرحمن عيسى · Abdulrahman Issa
 
-### Backend systems · Mobile apps · React interfaces
+### Laravel & Flutter Developer
 
-**[🌐 موقعي الشخصي](https://issa-portfolio-eight.vercel.app)**
+**Backend systems · Mobile apps · React interfaces**
 
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=7FB2E5&center=true&vCenter=true&width=700&lines=Laravel+Developer;Flutter+Developer;React+Developer;Building+Real+Systems" alt="Typing animation">
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=1F6FEB&center=true&vCenter=true&width=760&lines=I+build+real+systems+for+real+people;Laravel+backends+%C2%B7+Flutter+apps+%C2%B7+React+interfaces;Available+for+new+projects" alt="I build real systems for real people">
 
-أهلاً وسهلاً — أنا عبدالرحمن عيسى، مطوّر أركّز على بناء **أنظمة Laravel** و**تطبيقات Flutter** عملية يستخدمها ناس حقيقيون، مع واجهات **React** حديثة عند الحاجة.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_my_website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://issa-portfolio-eight.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-abdulrhman4iss-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abdulrhman4iss)
+![Available](https://img.shields.io/badge/Status-Available_for_new_projects-2ea44f?style=for-the-badge)
+![Profile views](https://komarev.com/ghpvc/?username=abdulrhman4iss&label=Profile%20views&color=1f6feb&style=for-the-badge)
 
-[![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
-[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
-[![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
-[![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com)
+أهلاً وسهلاً — أنا **عبدالرحمن عيسى**، مطوّر أبني **أنظمة إدارة Laravel** و**تطبيقات Flutter** وواجهات **React** واضحة وسريعة للمحلات والعيادات والطلاب والفرق الصغيرة.
+
+**I build management systems, mobile apps and web interfaces that real people actually use.**
 
 </div>
 
 ---
 
-## ✨ About Me
+<div align="center">
+
+| 🚀 Featured projects | 📱 Published Android apps | 🌍 Interfaces | ⚡ Focus |
+|:---:|:---:|:---:|:---:|
+| **6** | **3** | **Arabic + English** | **Real users, real results** |
+
+</div>
+
+## ✨ What I Build · ماذا أبني؟
+
+| 🖥️ Management Systems | 📱 Mobile Apps | 🎨 Web Interfaces |
+|---|---|---|
+| Laravel dashboards, authentication, roles & permissions, CRUD, search and reports | Flutter apps with Firebase / Supabase, offline-first flows and polished Arabic RTL | React interfaces, portfolios and interactive experiences with smooth motion |
+
 ```typescript
 const issa = {
-  role: "Full-Stack & Mobile Developer",
-  focus: ["Laravel", "Flutter", "React"],
-  building: ["OUDDA", "Daftar Debts", "IT Academic", "Clinic", "Guess Me", "Student Management System", "Laravel Auth & Roles", "Laravel Breeze Design"],
-  motto: "Polished, fast and made for real people."
+  role: "Laravel & Flutter Developer",
+  stack: ["Laravel", "Flutter", "React", "Firebase", "Supabase"],
+  builds: ["Management systems", "Mobile apps", "Web interfaces"],
+  motto: "Clear, fast and made for real people.",
+  availableForNewProjects: true
 };
 ```
 
 ## 🛠️ Tech Stack
 
-**Programming Languages:**
+<div align="center">
 
-![Languages](https://skillicons.dev/icons?i=php,dart,js,ts,html,css)
+<img src="https://skillicons.dev/icons?i=laravel,flutter,react,php,dart,ts,js,html,css,mysql,firebase,supabase,git,github,vscode&perline=8" alt="Laravel, Flutter, React, PHP, Dart, TypeScript, JavaScript, HTML, CSS, MySQL, Firebase, Supabase, Git, GitHub and VS Code">
 
-**Frameworks & Tools:**
+<br><br>
 
-![Frameworks](https://skillicons.dev/icons?i=laravel,flutter,react,firebase,supabase,mysql,git,github,vscode)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-- 🎯 Specializing in **Laravel, Flutter, and React**
-- 📱 Building Flutter apps that real students actually use
-- 🔥 Working with **Firebase** and **Supabase** for authentication, databases, and file storage
-- 📂 Building systems where doctors upload files and students download and use them
-- 🚀 Several projects are still in progress and not uploaded here yet — they are coming soon, in shaa Allah
-- ⚛️ Building modern React interfaces and portfolio experiences
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects · مشاريعي
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎓 IT Academic
 
-A Flutter application built for students, powered by **Firebase** for data storage and **Supabase Storage** for file storage, with **NoSQL**, search, and file sharing — doctors upload files to Supabase Storage and students download and use them.
+Flutter app for students: doctors upload files, students search, download and use them.
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![NoSQL](https://img.shields.io/badge/NoSQL-4DB33D?style=flat-square&logo=mongodb&logoColor=white)
-![Supabase Storage](https://img.shields.io/badge/Supabase%20Storage-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+**Result:** used by classmates for real course files.
 
-#### 📥 Download the App
+`Flutter` · `Firebase` · `Supabase Storage` · `NoSQL`
 
-For a faster and more reliable download, **copy the link below and paste it into Chrome**:
+[📥 Download — copy link into Chrome](https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drivesdk)
 
-```text
-https://drive.google.com/file/d/11tkC7qRYpo1Y8Cl2bGZq-mkfAIaDJNea/view?usp=drivesdk
-```
+> Source code is not public yet; I will share it after finalizing it, in shaa Allah.
 
-> 💡 If the download does not start or feels slow, try again at another time.
->
-> 🔒 The source code is not public yet — I will share it in the future, in shaa Allah, after I finalize it.
+</td>
+<td width="50%" valign="top">
 
-### More Projects
+### 📒 Daftar Debts · دفتر الديون
 
-| Project | Description | Stack |
-| --- | --- | --- |
-| **[OUDDA](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)** | Smart asset management system for organizing and tracking equipment with QR codes, borrowing, returns, and maintenance history | PHP · Laravel · MySQL |
-| **[Laravel Student & Course CRUD](https://github.com/abdulrhman4iss/laravel-student-course-crud)** | Students, courses & enrollments with search, validation, Login/Logout, Authentication & Authorization — Admin / Teacher / Viewer roles with different pages and permissions | PHP · Laravel · SQLite |
-| **[Laravel Breeze Design](https://github.com/abdulrhman4iss/laravel-breeze-design)** | Laravel Breeze authentication with a complete custom purple/gold design and Dark/Light mode | PHP · Laravel · Breeze |
-| **[Clinic](https://github.com/abdulrhman4iss/clinic)** | Clinic application built with Flutter · [Download APK](https://github.com/abdulrhman4iss/clinic/releases/download/v1.0.0/app-arm64-v8a-release.apk) | Flutter · Dart |
-| **[Daftar](https://github.com/abdulrhman4iss/daftar-debts)** | Arabic offline debt notebook for all commercial activities, offline-first, with daily on-device backup at 10:30 PM and customer statements · [Live preview](https://abdulrhman4iss.github.io/daftar-debts/) · [Download APK](https://github.com/abdulrhman4iss/daftar-debts/releases/download/v0.4.1/app-arm64-v8a-release.apk) | Flutter |
-| **[Guess Me «مين أنا؟»](https://github.com/abdulrhman4iss/guess-me)** | Heads Up-style Flutter party game — 140 characters, two teams, talk hints, phone tilt for correct/skip, sound & vibration, glass design · [📥 Download APK](https://github.com/abdulrhman4iss/guess-me/releases/download/v0.1.3/app-arm64-v8a-release.apk) | Flutter · Dart |
-| **[Student Management System](https://github.com/abdulrhman4iss/StudentManagementSystem)** | University student management system — Admin/Employee roles, students, teachers, courses, enrollments, grades, GPA calculation, reports & [project document](https://github.com/abdulrhman4iss/StudentManagementSystem/blob/main/Student-Management-System-Document.pdf) | Jakarta EE · GlassFish · MySQL |
-| **[issa Portfolio](https://issa-portfolio-eight.vercel.app/)** | My personal black/white glass-design portfolio — interactive hero that follows your cursor/tap, smooth high-frame motion, auto-updated from GitHub, with direct project ordering via WhatsApp · [Source code](https://github.com/abdulrhman4iss/issa-portfolio) | React · Vite |
+Arabic offline debt notebook for all commercial activities, with customer statements and daily on-device backup at **10:30 PM**.
+
+**Result:** published and works fully offline.
+
+`Flutter` · `Android` · `Offline-first`
+
+[💻 Repository](https://github.com/abdulrhman4iss/daftar-debts) · [👀 Live preview](https://abdulrhman4iss.github.io/daftar-debts/) · [📥 APK v0.4.1](https://github.com/abdulrhman4iss/daftar-debts/releases/download/v0.4.1/app-arm64-v8a-release.apk)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏷️ OUDDA Asset Management
+
+Smart asset management with QR codes, borrowing, returns and maintenance history.
+
+**Result:** equipment organized and traceable end to end.
+
+`PHP` · `Laravel` · `MySQL`
+
+[💻 Repository](https://github.com/abdulrhman4iss/OUDDA-Asset-Management-System)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎓 Student Management System
+
+University system with Admin/Employee roles, departments, courses, enrollments, grades, weighted GPA, JPQL reports and async reports.
+
+**Result:** complete Jakarta EE system with a full project document.
+
+`Jakarta EE` · `GlassFish` · `MySQL` · `JPA`
+
+[💻 Repository](https://github.com/abdulrhman4iss/StudentManagementSystem) · [📄 Project document](https://github.com/abdulrhman4iss/StudentManagementSystem/blob/main/Student-Management-System-Document.pdf)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏥 Clinic
+
+Clinic application built with Flutter and published as an Android release.
+
+**Result:** installable APK, ready to try.
+
+`Flutter` · `Dart` · `Android`
+
+[💻 Repository](https://github.com/abdulrhman4iss/clinic) · [📥 APK v1.0.0](https://github.com/abdulrhman4iss/clinic/releases/download/v1.0.0/app-arm64-v8a-release.apk)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎭 Guess Me · «مين أنا؟»
+
+Heads Up-style party game: 140 characters, two teams, spoken hints, phone tilt for correct/skip, sound and vibration.
+
+**Result:** published party game with a glass design.
+
+`Flutter` · `Dart` · `Android`
+
+[💻 Repository](https://github.com/abdulrhman4iss/guess-me) · [📥 APK v0.1.3](https://github.com/abdulrhman4iss/guess-me/releases/download/v0.1.3/app-arm64-v8a-release.apk)
+
+</td>
+</tr>
+</table>
+
+### More Work
+
+| Project | What it proves | Stack |
+|---|---|---|
+| **[Laravel Student & Course CRUD](https://github.com/abdulrhman4iss/laravel-student-course-crud)** | Login/Logout, Authentication & Authorization — Admin / Teacher / Viewer with different pages, buttons and server-side permissions | Laravel · SQLite |
+| **[Laravel Breeze Design](https://github.com/abdulrhman4iss/laravel-breeze-design)** | Complete custom purple/gold authentication design with Dark/Light mode | Laravel · Breeze |
+| **[issa Portfolio](https://issa-portfolio-eight.vercel.app)** | Black/white glass portfolio, hero that follows your cursor/tap, smooth high-frame motion, direct ordering · [Source](https://github.com/abdulrhman4iss/issa-portfolio) | React · Vite |
 
 ## 🔨 Currently Building
 
 - 📱 Flutter applications used by my classmates
-- ☁️ Apps powered by Firebase and Supabase
-- 📁 File-sharing workflows: doctors upload, students download
-- ⚛️ React interfaces, including this portfolio
-- 🔐 Laravel authentication & role-based authorization systems
+- 🔐 Laravel authentication and role-based authorization systems
+- ☁️ Firebase and Supabase powered workflows
+- ⚛️ React interfaces and interactive portfolio experiences
 
-## 💡 What I Build
+## 📈 Contribution Activity
 
-- Management systems and dashboards with Laravel
-- Cross-platform mobile apps with Flutter
-- Modern web interfaces with React
-- Practical tools that solve real problems for real users
+<div align="center">
+
+<img src="https://ghchart.rshah.org/1f6feb/abdulrhman4iss" alt="Abdulrahman Issa GitHub contribution chart" width="100%">
+
+</div>
 
 ---
 
 <div align="center">
 
-**Thanks for visiting my profile — more projects are on the way ⭐**
+## 🤝 Let's Build Something Real
 
-</div>
+**عندك مشروع؟** شوف أعمالي واطلب مشروعك من موقعي.
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=90&section=footer" alt="Animated footer" width="100%">
+[![Start a project](https://img.shields.io/badge/Start_a_project-%D8%A7%D8%A8%D8%AF%D8%A3_%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D9%83-000000?style=for-the-badge)](https://issa-portfolio-eight.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-issa--portfolio--eight.vercel.app-1f6feb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://issa-portfolio-eight.vercel.app)
+
+**Thanks for visiting — more projects are on the way ⭐**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:000000&height=100&section=footer" alt="" width="100%">
+
 </div>
